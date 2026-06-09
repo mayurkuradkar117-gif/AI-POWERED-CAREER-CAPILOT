@@ -1,0 +1,204 @@
+{
+  "users": [
+    {
+      "email": "testuser-1780932009843@example.com",
+      "password": "$2a$10$cXVGlLpTN/DEBmO.UcOiI.CM2ZDa.KMrPfGCahhJQaLjuzUIZTXt6",
+      "_id": "091df72b873f45ede4909cd5",
+      "createdAt": "2026-06-08T15:20:09.888Z"
+    },
+    {
+      "email": "testuser-1780932057239@example.com",
+      "password": "$2a$10$0otcYPHYYmRqjDXUWsKaQOrzMjAsuAE.i3AHLcOu.Pl8FFooY.vGK",
+      "_id": "390252eb09b811cdccd299f8",
+      "createdAt": "2026-06-08T15:20:57.283Z"
+    },
+    {
+      "email": "p@gmail.com",
+      "password": "$2a$10$dbpREVbA.DDZQkdd21nMweKZEEsRTypRDR5rgMORnBWVsXVio7MXy",
+      "_id": "8ab6228da6c928481c22da60",
+      "createdAt": "2026-06-08T15:22:02.086Z"
+    },
+    {
+      "email": "m@gmail.com",
+      "password": "$2a$10$AdsGk44WCBFTI4iVEe6/e..gAwFgZiQa0pQvQMgVgLk0re6nvJd8i",
+      "_id": "04bb02d46b0d519996729ff3",
+      "createdAt": "2026-06-09T14:02:17.374Z"
+    },
+    {
+      "email": "y@gmail.com",
+      "password": "$2a$10$yaTxJA4wvvrwdLkSvDNnEOs27n0M05C4XuWQ6zJdT9Vkvf2byx1ke",
+      "_id": "c2c908d1ff6484809a8cf34e",
+      "createdAt": "2026-06-09T14:10:08.367Z"
+    },
+    {
+      "email": "r@gmail.com",
+      "password": "$2a$10$8iFb89fATvW5f7upfEeh6eolU06wWYCe6tPDZuUWRlxsCx6XH5c2y",
+      "_id": "2a6a83c7ff2da2ef6ec3c577",
+      "createdAt": "2026-06-09T14:25:02.696Z"
+    }
+  ],
+  "profiles": [
+    {
+      "user": "091df72b873f45ede4909cd5",
+      "name": "Test Tester",
+      "_id": "664e960bcb7ae49307c8e555",
+      "createdAt": "2026-06-08T15:20:09.985Z",
+      "title": "Senior Developer",
+      "bio": "Passionate coding helper",
+      "skills": [
+        "JavaScript",
+        "Node.js",
+        "Mongoose"
+      ],
+      "updatedAt": "2026-06-08T15:20:10.107Z"
+    },
+    {
+      "user": "390252eb09b811cdccd299f8",
+      "name": "Test Tester",
+      "_id": "0fdcbd951008bda63325c059",
+      "createdAt": "2026-06-08T15:20:57.408Z",
+      "title": "Senior Developer",
+      "bio": "Passionate coding helper",
+      "skills": [
+        "JavaScript",
+        "Node.js",
+        "Mongoose"
+      ],
+      "updatedAt": "2026-06-08T15:20:57.513Z"
+    },
+    {
+      "user": "8ab6228da6c928481c22da60",
+      "name": "p",
+      "_id": "e70296bbd682405bf0b40b82",
+      "createdAt": "2026-06-08T15:22:02.187Z"
+    },
+    {
+      "user": "04bb02d46b0d519996729ff3",
+      "name": "m",
+      "_id": "79497d08cfc8d241bf02ea13",
+      "createdAt": "2026-06-09T14:02:17.478Z"
+    },
+    {
+      "user": "c2c908d1ff6484809a8cf34e",
+      "name": "y",
+      "_id": "7c1f5833746cc5258b6e8d06",
+      "createdAt": "2026-06-09T14:10:08.496Z"
+    },
+    {
+      "user": "2a6a83c7ff2da2ef6ec3c577",
+      "name": "r",
+      "_id": "a13cc4612849abcf7eccffef",
+      "createdAt": "2026-06-09T14:25:02.815Z"
+    }
+  ],
+  "resumes": [],
+  "roadmaps": [
+    {
+      "user": "091df72b873f45ede4909cd5",
+      "targetRole": "Backend Engineer",
+      "topics": [],
+      "_id": "b783f2f637a5cf0f88536810",
+      "createdAt": "2026-06-08T15:20:10.919Z"
+    },
+    {
+      "user": "390252eb09b811cdccd299f8",
+      "targetRole": "Backend Developer",
+      "topics": [
+        {
+          "title": "Foundations & Version Control",
+          "description": "Learn Git, basic CLI commands, and network fundamentals.",
+          "order": 1,
+          "tasks": [
+            {
+              "title": "Learn Advanced Git Branching & Merging workflows",
+              "completed": false,
+              "_id": "c9d7a24c505f5ea37e0bcbcf"
+            },
+            {
+              "title": "Understand HTTP status codes, verbs, and header payloads",
+              "completed": false,
+              "_id": "3935962ec8d6ff1f20d567a2"
+            },
+            {
+              "title": "Deploy a simple project using SSH or SFTP",
+              "completed": false,
+              "_id": "d8155a605a3b8f45e55ed4ce"
+            }
+          ],
+          "_id": "b101ad1827963650c8697cbd"
+        },
+        {
+          "title": "Advanced Core Programming & TypeScript",
+          "description": "Master strict typing, asynchronous queues, and memory safety.",
+          "order": 2,
+          "tasks": [
+            {
+              "title": "Understand TypeScript interfaces, generics, and namespaces",
+              "completed": false,
+              "_id": "9debc245c3781aca6f2a0e63"
+            },
+            {
+              "title": "Implement Promise queues and handle race conditions",
+              "completed": false,
+              "_id": "3d05e722354df6ceb70fc97e"
+            },
+            {
+              "title": "Study memory leaks and garbage collection hooks in JavaScript",
+              "completed": false,
+              "_id": "cb1c429211b328db096085a7"
+            }
+          ],
+          "_id": "f609d09284a1912f3bb13092"
+        },
+        {
+          "title": "Enterprise Architecture & Cloud Storage",
+          "description": "Build scalable schemas, caching pipelines, and container structures.",
+          "order": 3,
+          "tasks": [
+            {
+              "title": "Design normalized SQL and document-based NoSQL schemas",
+              "completed": false,
+              "_id": "138a44bc1581e4fec8dd6d9d"
+            },
+            {
+              "title": "Integrate Redis caching to avoid database bottlenecks",
+              "completed": false,
+              "_id": "5c55bd02af4d8a7753a08141"
+            },
+            {
+              "title": "Build optimized multi-stage Dockerfiles",
+              "completed": false,
+              "_id": "43b06f7ec24277a452e8d9a6"
+            }
+          ],
+          "_id": "fb22abc734af158d7925136d"
+        },
+        {
+          "title": "CI/CD Pipelines & Orchestrated Deployments",
+          "description": "Automate build runs, staging runs, and load balancing.",
+          "order": 4,
+          "tasks": [
+            {
+              "title": "Create YAML configuration for GitHub Actions tests",
+              "completed": false,
+              "_id": "32fa06098aa466f497bf465f"
+            },
+            {
+              "title": "Configure Nginx as a reverse proxy with TLS certificates",
+              "completed": false,
+              "_id": "657fecf03f2c639bbb5d0fc2"
+            },
+            {
+              "title": "Study basic Kubernetes Pods, Deployments, and Services",
+              "completed": false,
+              "_id": "4e60c194c402d8620857f904"
+            }
+          ],
+          "_id": "5b707d97f4534ffbc278c8da"
+        }
+      ],
+      "_id": "43af7ac1839407e6bed648fd",
+      "createdAt": "2026-06-08T15:20:58.336Z"
+    }
+  ]
+}

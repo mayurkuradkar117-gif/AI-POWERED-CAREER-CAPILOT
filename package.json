@@ -1,0 +1,16 @@
+{
+  "name": "devpilot-ai-parent",
+  "version": "1.0.0",
+  "description": "DevPilot AI - Career Copilot Monorepo",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd backend && node server.js\" \"cd frontend && node node_modules/vite/bin/vite.js\"",
+"backend": "cd backend && node server.js",
+    "frontend": "cd frontend && node node_modules/vite/bin/vite.js",
+    "start": "cd backend && node server.js",
+    "build": "cd frontend && node node_modules/vite/bin/vite.js build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
